@@ -1,0 +1,7 @@
+﻿streamlit
+edge-tts
+moviepy
+pillow
+google-genai
+imageio-ffmpeg
+numpy
