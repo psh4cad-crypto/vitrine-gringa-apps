@@ -1,7 +1,5 @@
 ﻿streamlit
 edge-tts
-moviepy>=2.0.0
+moviepy
 pillow
 google-genai
-imageio-ffmpeg
-numpy
